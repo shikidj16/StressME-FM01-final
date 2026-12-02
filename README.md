@@ -65,6 +65,12 @@ openpyxl
 These optional host packages are not needed for model solving because all
 final result tables and figures are already included.
 
+The manuscript differential-expression and FACS notebooks additionally use
+Jupyter, seaborn, requests, FlowKit and the Python packages listed above. The
+RNA-seq differential-expression script requires R with `DESeq2` and `ggplot2`.
+The alignment and read-counting notebooks document workflows using STAR and
+featureCounts, respectively.
+
 ## 3. Package contents
 
 ```text
@@ -80,12 +86,24 @@ FINAL_ME_FM01_NH4CL_FORMAMIDE/
 |   |-- complete_ME_results.xlsx   Consolidated workbook
 |   `-- csv/                       Raw, combined and figure-traceability CSVs
 |-- figures/                       Final carbon and cofactor PNGs
+|-- manuscript_DESeq_FACS_analysis/
+|                                  Manuscript RNA-seq and FACS analyses
 `-- FILE_MANIFEST_SHA256.csv       File sizes and SHA-256 checksums
 ```
 
 The `model_snapshots/` directories contain the exact configured model pickle,
 solution pickle, qMINOS basis, arguments, configuration and original run log
 for each finalized condition.
+
+### Manuscript differential-expression and FACS analysis
+
+`manuscript_DESeq_FACS_analysis/` contains the analysis notebooks and scripts
+used for the manuscript's RNA-seq differential-expression and fluorescence-
+activated cell sorting (FACS) analyses. It includes the DESeq2 three-group
+workflow, normalized-expression visualization, *E. coli* annotation-file
+generation, STAR alignment and featureCounts workflows, and separate FACS
+analyses for betaxanthin and mCherry fluorescence. See the README inside that
+folder for the individual file descriptions and dependencies.
 
 ## 4. Quick start
 
