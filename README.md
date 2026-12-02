@@ -1,7 +1,19 @@
 # Finalized StressME two-condition package
 
-This package reproduces the finalized ME-model comparison between **FM01 +
-NH4Cl** and **FM01 + Formamide**.
+This repository contains two complementary parts of the manuscript analysis:
+
+1. **StressME simulations and results:** the finalized ME-model comparison
+   between **FM01 + NH4Cl** and **FM01 + Formamide**, including model source
+   code, configured model snapshots, complete results, figure-source data and
+   reproducible Docker launchers.
+2. **RNA-seq and FACS analyses:**
+   [`manuscript_DESeq_FACS_analysis/`](manuscript_DESeq_FACS_analysis/) contains
+   the differential-expression, sequencing-processing and cell-sorting
+   analyses used for the manuscript, including DESeq2, STAR, featureCounts,
+   betaxanthin FACS and mCherry FACS workflows.
+
+The finalized ME-model comparison uses the following condition-specific
+configurations:
 
 - **FM01 + NH4Cl:** the reverse direction of `LDH_D` and the forward direction
   of `LDH_D2` are blocked to remove the diagnosed internal lactate-
