@@ -299,6 +299,8 @@ snapshot.
 
 `FILE_MANIFEST_SHA256.csv` provides the size and SHA-256 digest of every
 delivered file. Recompute hashes with `Get-FileHash -Algorithm SHA256` on
-PowerShell or `sha256sum` on Linux/macOS. Simulation and analysis decisions are
-documented in `METHODS_AND_PROVENANCE.md` and `PUBLICATION_METHODS.md`.
+PowerShell or `sha256sum` on Linux/macOS. Exact simulation settings and applied
+constraints are recorded in each condition's `config.json`. The carbon and
+cofactor calculations can be traced through the CSV files under
+`results/csv/figure_traceability/`.
 
